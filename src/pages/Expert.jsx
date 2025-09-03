@@ -4,7 +4,8 @@ export default function Expert() {
 
     const [experts, setExperts] = React.useState([
         {id: 1, name: 'John Doe', bio: 'Expert in React', industry: 'Software Development'},
-        {id: 2, name: 'Jane Smith', bio: 'Expert in Neurology', industry: 'Healthcare'}
+        {id: 2, name: 'Jane Smith', bio: 'Expert in Neurology', industry: 'Healthcare'},
+        {id: 3, name: 'Alice Johnson', bio: 'Expert in AI', industry: 'Technology'},
     ]);
   return (
     <>
